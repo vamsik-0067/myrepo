@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.10.12 on linux)" generated="2026-04-01T13:24:14.856234" rpa="false" schemaversion="5">
+<suite id="s1" name="Testing" source="/home/oranautomation/automation/TIP_Test_Cases/Vamsi/practic/selenium/testing.robot">
+<test id="s1-t1" name="Looking" line="15">
+<kw name="Open Connection" owner="SSHLibrary">
+<arg>192.168.203.243</arg>
+<doc>Opens a new SSH connection to the given ``host`` and ``port``.</doc>
+<status status="PASS" start="2026-04-01T13:24:15.097650" elapsed="0.000321"/>
+</kw>
+<kw name="Login" owner="SSHLibrary">
+<msg time="2026-04-01T13:24:15.098383" level="INFO">Logging into '192.168.203.243:22' as 'Administrator'.</msg>
+<msg time="2026-04-01T13:24:16.450494" level="INFO">Read output: [?9001h[?1004h[?25l[2J[m[H
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[H]0;C:\WINDOWS\system32\conhost.exe[?25hMicrosoft Windows [Version 10.0.26200.8037]
+(c) Microsoft Corporation. All rights reserved.
+]0;Administrator: C:\WINDOWS\system32\conhost.exe
+administrator@DESKTOP-3T6367O C:\Users\Administrator&gt;</msg>
+<arg>Administrator</arg>
+<arg>Ranzure@123</arg>
+<doc>Logs into the SSH server with the given ``username`` and ``password``.</doc>
+<status status="PASS" start="2026-04-01T13:24:15.098171" elapsed="1.352679"/>
+</kw>
+<kw name="Execute Command" owner="SSHLibrary">
+<msg time="2026-04-01T13:24:16.451995" level="INFO">Executing command 'cd C:\Users\Administrator\robot_project &amp;&amp; venv\Scripts\python.exe -m robot --console quiet UE_Attach_get_ip.robot'.</msg>
+<msg time="2026-04-01T13:24:30.737581" level="INFO">Command exited with return code 0.</msg>
+<msg time="2026-04-01T13:24:30.738018" level="INFO">${output} = Final IP: 14.0.0.61</msg>
+<var>${output}</var>
+<arg>cd C:\\Users\\Administrator\\robot_project &amp;&amp; venv\\Scripts\\python.exe -m robot --console quiet UE_Attach_get_ip.robot</arg>
+<doc>Executes ``command`` on the remote machine and returns its outputs.</doc>
+<status status="PASS" start="2026-04-01T13:24:16.451567" elapsed="14.286524"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${output}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-04-01T13:24:30.738702" elapsed="0.000516"/>
+</kw>
+<kw name="Get Regexp Matches" owner="String">
+<msg time="2026-04-01T13:24:30.740537" level="INFO">${value} = ['14.0.0.61']</msg>
+<var>${value}</var>
+<arg>${output}</arg>
+<arg>\\d+\\.\\d+\\.\\d+\\.\\d+</arg>
+<doc>Returns a list of all non-overlapping matches in the given string.</doc>
+<status status="PASS" start="2026-04-01T13:24:30.739619" elapsed="0.000990"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-04-01T13:24:30.742419" level="INFO">${final} = 14.0.0.61</msg>
+<var>${final}</var>
+<arg>${value[0]}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-04-01T13:24:30.741016" elapsed="0.001474"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${final}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-04-01T13:24:30.742891" elapsed="0.000446"/>
+</kw>
+<status status="PASS" start="2026-04-01T13:24:15.096448" elapsed="15.647266"/>
+</test>
+<doc>TIFG_E2E_5.3_Registration and Deregistration of Single UE</doc>
+<status status="PASS" start="2026-04-01T13:24:14.857322" elapsed="15.887420"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="1" fail="0" skip="0" id="s1" name="Testing">Testing</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

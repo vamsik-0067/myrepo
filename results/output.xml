@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.10.12 on linux)" generated="2026-03-16T12:17:24.452310" rpa="false" schemaversion="5">
+<suite id="s1" name="TC18" source="/home/oranautomation/automation/TIP_Test_Cases/Vamsi/practic/selenium/TC18.robot">
+<test id="s1-t1" name="TC01" line="5">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>logintopage</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T12:17:24.603693" elapsed="0.000294"/>
+</kw>
+<tag>sanity</tag>
+<status status="PASS" start="2026-03-16T12:17:24.602560" elapsed="0.001646"/>
+</test>
+<test id="s1-t2" name="TC02" line="9">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Working there</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T12:17:24.604837" elapsed="0.000209"/>
+</kw>
+<tag>regression</tag>
+<status status="PASS" start="2026-03-16T12:17:24.604479" elapsed="0.000757"/>
+</test>
+<test id="s1-t3" name="TC03" line="13">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Performing actions</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T12:17:24.605777" elapsed="0.000199"/>
+</kw>
+<tag>sanity</tag>
+<status status="PASS" start="2026-03-16T12:17:24.605457" elapsed="0.000683"/>
+</test>
+<test id="s1-t4" name="TC04" line="17">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Logoutpage</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T12:17:24.606674" elapsed="0.000164"/>
+</kw>
+<tag>regression</tag>
+<status status="PASS" start="2026-03-16T12:17:24.606374" elapsed="0.000606"/>
+</test>
+<status status="PASS" start="2026-03-16T12:17:24.453614" elapsed="0.153820"/>
+</suite>
+<statistics>
+<total>
+<stat pass="4" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="2" fail="0" skip="0">regression</stat>
+<stat pass="2" fail="0" skip="0">sanity</stat>
+</tag>
+<suite>
+<stat pass="4" fail="0" skip="0" id="s1" name="TC18">TC18</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
